@@ -1,0 +1,125 @@
+{
+  "corpus_id": "bagong_house",
+  "title_zh": "巴公房子中英文住客助手语料库",
+  "title_en": "Bagong House (Hotel Panoff) Bilingual Guest Assistant Corpus",
+  "version": "1.0.0",
+  "quick_topics": [
+    {"id": "checkin", "label_zh": "入住与退房", "label_en": "Check-in & Out", "q_zh": "入住和退房时间是几点？可以延迟退房吗？", "q_en": "What are the check-in and check-out times?"},
+    {"id": "breakfast", "label_zh": "早餐服务", "label_en": "Breakfast", "q_zh": "酒店提供早餐吗？早餐是什么形式？", "q_en": "Is breakfast included and what style is served?"},
+    {"id": "transit", "label_zh": "地铁与交通", "label_en": "Metro & Transit", "q_zh": "怎么坐地铁或公交来巴公房子？附近有轮渡吗？", "q_en": "How do I get to Bagong House by metro or ferry?"},
+    {"id": "nearby", "label_zh": "周边漫步", "label_en": "Nearby Sights", "q_zh": "巴公房子周边步行能逛哪些景点？", "q_en": "What attractions are within walking distance?"},
+    {"id": "facilities", "label_zh": "设施与展馆", "label_en": "Facilities & Museum", "q_zh": "酒店里有哪些公共空间和万里茶道展览馆？", "q_en": "What facilities and exhibitions are inside the hotel?"},
+    {"id": "history", "label_zh": "百年历史", "label_en": "Building History", "q_zh": "介绍一下巴公房子的建造历史和保护级别", "q_en": "Tell me the history and heritage status of Bagong House."}
+  ],
+  "fact_cards": [
+    {
+      "id": "bg_checkin_checkout",
+      "entity_id": "hotel_policy",
+      "topic": "checkin_checkout",
+      "keywords_zh": ["入住", "退房", "时间", "几点", "延迟退房", "提前入住", "前台", "24小时", "办理", "check in", "check out"],
+      "keywords_en": ["check-in", "check in", "check-out", "check out", "time", "late checkout", "early checkin", "arrival", "departure", "front desk", "24-hour"],
+      "answer_zh": "武汉风貌巴公邸酒店标准入住时间为 15:00 以后，标准退房时间为次日 12:00 以前；一楼前台提供 24 小时接待服务。如需提前入住、延迟退房或寄存行李，可点击页面「一键转前台」提交需求，由前台按当日房态为您协调。温馨提示：本助手不收集护照号或身份证号等证件信息，办理入住时请携有效身份证件至一楼前台核验。",
+      "answer_en": "Standard check-in at Hotel Panoff (Bagong House) begins at 3:00 PM (15:00), and check-out is by 12:00 noon. Our ground-floor front desk operates 24 hours a day. If you would like to request early check-in, late check-out, or luggage storage, simply tap 'Contact Front Desk' and our team will assist based on availability. For your privacy, this assistant never collects passport or ID numbers—please present your valid ID in person at the front desk upon arrival.",
+      "citations": [
+        {"title": "武汉风貌巴公邸酒店公开入住须知（演示住宿规则）", "org": "武汉风貌巴公邸酒店公开信息 / SAIG 住客须知", "ref": "公开入住政策：15:00 入住 / 12:00 退房 / 24h 前台", "verified_type": "hotel_policy"}
+      ]
+    },
+    {
+      "id": "bg_breakfast",
+      "entity_id": "hotel_policy",
+      "topic": "breakfast",
+      "keywords_zh": ["早餐", "早饭", "吃什么", "几点吃", "中式", "西式", "单点", "半自助", "热干面", "餐厅", "饮食", "素食"],
+      "keywords_en": ["breakfast", "morning", "dining", "food", "restaurant", "buffet", "a la carte", "chinese", "western", "vegetarian", "meal"],
+      "answer_zh": "酒店为住客提供精致早餐，采用单点与半自助相结合的方式，支持按个人口味选择中式或西式套餐（亦常备武汉特色风味选项）。常规早餐供应时段为 07:00–10:30（具体以入住当日房卡夹及餐厅通知为准）。如有清真、素食或食物过敏需求，欢迎点击「一键转前台」提前备注给餐厅团队。",
+      "answer_en": "Hotel Panoff offers a curated breakfast combining à la carte ordering with a semi-buffet spread, featuring both Chinese and Western set menus alongside seasonal Wuhan local specialties. Breakfast is typically served from 7:00 AM to 10:30 AM (please confirm exact hours on your welcome card). For dietary preferences or allergies, tap 'Contact Front Desk' so our kitchen can prepare in advance.",
+      "citations": [
+        {"title": "武汉风貌巴公邸酒店公开餐饮服务说明", "org": "武汉风貌巴公邸酒店公开信息 / SAIG 住宿须知", "ref": "单点与半自助结合 · 中西式套餐", "verified_type": "hotel_policy"}
+      ]
+    },
+    {
+      "id": "bg_rooms_facilities",
+      "entity_id": "hotel_policy",
+      "topic": "rooms_facilities",
+      "keywords_zh": ["客房", "房间", "套房", "45间", "巴公套房", "露台", "设施", "wifi", "网络", "无线", "空调", "洗衣", "健身", "中庭", "小酒馆", "咖啡"],
+      "keywords_en": ["room", "rooms", "suite", "45", "terrace", "balcony", "facilities", "amenities", "wifi", "wi-fi", "internet", "laundry", "courtyard", "bistro", "coffee"],
+      "answer_zh": "酒店在最大程度保留百年历史建筑原貌的基础上，共设有 45 间格局各不相同的复古摩登客房与套房；其中标志性的“巴公套房”配有全景户外露台，可俯瞰黎黄陂路与老汉口街景。一楼配备中庭花园、巴公小酒馆与咖啡空间，全楼覆盖免费高速 Wi-Fi，并提供 24 小时礼宾与行李寄存服务。如需加床、婴儿床或送洗服务，请点「一键转前台」。",
+      "answer_en": "Preserving the original triangular heritage floor plan, Hotel Panoff features 45 individually shaped guestrooms and suites in a refined vintage-modern aesthetic—including the signature Panoff Suite with a panoramic terrace overlooking Lihuangpi Road. On the ground floor, guests can unwind in the central courtyard garden, Bagong Bistro, and coffee lounge. Complimentary high-speed Wi-Fi, 24-hour concierge, and luggage storage are available throughout the hotel; tap 'Contact Front Desk' for extra beds or laundry requests.",
+      "citations": [
+        {"title": "武汉风貌巴公邸酒店业态与修缮活化公开报道", "org": "武汉市人民政府 / 湖北省人民政府公开报道", "ref": "wuhan.gov.cn & hubei.gov.cn 2024年12月开业资料", "verified_type": "official"}
+      ]
+    },
+    {
+      "id": "bg_tea_museum",
+      "entity_id": "bagong_house",
+      "topic": "tea_exhibition",
+      "keywords_zh": ["万里茶道", "展览馆", "展馆", "博物馆", "一楼", "周一", "闭馆", "休馆", "开放时间", "参观"],
+      "keywords_en": ["wanli tea road", "tea road", "exhibition", "museum", "gallery", "monday", "closed", "open", "visit", "first floor"],
+      "answer_zh": "巴公房子一楼设有“万里茶道展览馆”，通过多媒体与历史展陈系统讲述汉口“东方茶港”与中俄万里茶道的历史记忆。该展馆常规为周一休馆（遇法定节假日或特别活动以现场公告为准），住客与公众均可在开放时段前往参观。",
+      "answer_en": "The Wanli Tea Road Exhibition Hall is located on the ground floor of Bagong House, showcasing Hankou's heritage as the historic 'Tea Port of the Orient' through multimedia displays and archival artifacts. Please note that the exhibition hall is regularly closed on Mondays (subject to public-holiday notices).",
+      "citations": [
+        {"title": "巴公房子万里茶道展览馆公开开放信息", "org": "湖北省人民政府 / 武汉风貌巴公邸酒店公开资料", "ref": "hubei.gov.cn & hotelbanov.com 展馆介绍", "verified_type": "official"}
+      ]
+    },
+    {
+      "id": "bg_address_transit",
+      "entity_id": "hotel_policy",
+      "topic": "transit_location",
+      "keywords_zh": ["地址", "在哪里", "怎么去", "交通", "地铁", "大智路", "江汉路", "公交", "轮渡", "码头", "机场", "高铁", "火车站", "打车", "停车"],
+      "keywords_en": ["address", "location", "where", "how to get", "transit", "transport", "metro", "subway", "dazhi", "jianghan", "bus", "ferry", "airport", "train", "taxi", "parking"],
+      "answer_zh": "巴公房子（武汉风貌巴公邸酒店）地址为：武汉市江岸区洞庭街73号（近黎黄陂路、鄱阳街、兰陵路交会处）。\n• 地铁：步行约 10–15 分钟可达「大智路站」（1号线/6号线 B口，约 1 公里）或「江汉路站」（2号线/6号线 C口，约 1.2–1.3 公里）。\n• 公交与轮渡：附近有「鄱阳街兰陵路」公交站；步行可至武汉关轮渡码头，方便乘轮渡夜游长江。\n• 机场/高铁：往返天河机场、汉口站或武汉站可乘坐地铁 2 号线/1 号线换乘，或请前台协助预约网约车/出租车。",
+      "answer_en": "Hotel Panoff (Bagong House) is located at No. 73 Dongting Street, Jiang'an District, Wuhan (right beside Lihuangpi Road).\n• Metro: A 10–15 minute walk to Dazhi Road Station (Lines 1 & 6, Exit B, ~1 km) or Jianghan Road Station (Lines 2 & 6, Exit C, ~1.2–1.3 km).\n• Bus & Ferry: 'Poyang St / Lanling Rd' bus stop is right nearby, and the historic Wuhan Customs Ferry Pier is within easy reach for scenic Yangtze River crossings.\n• Airport & Rail: Connect via Metro Line 2 to Tianhe International Airport or Hankou Railway Station, or tap 'Contact Front Desk' to arrange a taxi or car service.",
+      "citations": [
+        {"title": "武汉风貌巴公邸酒店交通与区位公开指引", "org": "武汉风貌巴公邸酒店公开资料", "ref": "洞庭街73号 · 地铁1/2/6号线及武汉关轮渡指引", "verified_type": "hotel_policy"}
+      ]
+    },
+    {
+      "id": "bg_nearby_sights",
+      "entity_id": "hotel_policy",
+      "topic": "nearby_attractions",
+      "keywords_zh": ["周边", "附近", "景点", "好玩", "逛", "步行", "黎黄陂路", "咸安坊", "江滩", "江汉路", "平和打包厂", "八七会议", "宋庆龄", "黄鹤楼", "citywalk", "漫步"],
+      "keywords_en": ["nearby", "around", "attractions", "sights", "walk", "walking", "lihuangpi", "xiananfang", "river beach", "jianghan road", "yellow crane tower", "citywalk", "explore", "things to do"],
+      "answer_zh": "走出巴公房子即置身汉口历史风貌区核心步行圈：\n• 出门即达：黎黄陂路街头博物馆（604米欧式风貌老街，咖啡与独立小店林立）。\n• 步行 3–10 分钟：咸安坊（老汉口高级里份街区）、汉口江滩与沿江大道（赏长江夜景）、平和打包厂旧址（1905年工业遗产文创园）、八七会议会址、宋庆龄汉口旧居与詹天佑故居。\n• 步行约 15–20 分钟：江汉路步行街与江汉关博物馆。\n• 乘船或打车：可便捷前往黄鹤楼、武汉美术馆及东湖风景区。",
+      "answer_en": "Stepping outside Bagong House puts you in the heart of Hankou's historic walking quarter:\n• Right downstairs: Lihuangpi Road Street Museum (a 604-meter heritage street lined with early-20th-century architecture and cafes).\n• 3–10 min walk: Xian'anfang historic alleyway quarter, Hankou River Beach along Yanjiang Avenue, Pinghe Packing Plant (1905 creative hub), August 7th Conference Site, Soong Ching Ling's Former Residence, and Zhan Tianyou's Former Residence.\n• 15–20 min walk: Jianghan Road Pedestrian Street and the Hankou Customs Museum.\n• Short ride or ferry: Yellow Crane Tower and Wuhan Art Museum.",
+      "citations": [
+        {"title": "汉口历史文化风貌区导览与巴公房子周边公开资料", "org": "武汉市文化和旅游局 / 武汉风貌巴公邸酒店公开信息", "ref": "黎黄陂路、咸安坊、汉口江滩步行圈指引", "verified_type": "official"}
+      ]
+    },
+    {
+      "id": "bg_history_full",
+      "entity_id": "bagong_house",
+      "topic": "building_history",
+      "keywords_zh": ["巴公房子", "历史", "建造", "哪年", "1901", "1910", "巴诺夫", "谁建", "保护", "文保", "红砖", "三角形", "大巴公", "小巴公", "前身", "故事"],
+      "keywords_en": ["history", "built", "year", "1901", "1910", "panoff", "who built", "story", "heritage", "protected", "red brick", "triangular", "architecture", "restoration"],
+      "answer_zh": "巴公房子始建于1901年、建成于1910年（清宣统二年），由俄国茶商 J.K.巴诺夫（J.K. Panoff，俗称“巴公”）出资兴建，是汉口第一座多层高端公寓建筑。大楼平面呈独特的锐角三角形，由“大巴公”和“小巴公”围合出三角形内院，外立面采用约56万块手工修复的清水红砖。保护级别上，它是武汉市一级优秀历史建筑，2019年作为“万里茶道”重要遗产点入选《中国世界文化遗产预备名单》，2021年12月获批列为湖北省文物保护单位；经保护性修缮后，于2024年12月以“武汉风貌巴公邸酒店”对外开放。",
+      "answer_en": "Bagong House was started in 1901 and completed in 1910 by Russian tea merchant J.K. Panoff ('Bagong'), owner of the Fuchang Brick Tea Factory. As Hankou's first multi-story upscale apartment building, it features a signature acute-triangular plan—combining 'Great Bagong' and 'Little Bagong' around a central courtyard—and a fair-faced facade restored from roughly 560,000 historic red bricks. It is a Wuhan Class-I Historic Building, was inscribed on China's World Heritage Tentative List in 2019 ('Wanli Tea Road'), became a Hubei Provincial Cultural Heritage Site in December 2021, and reopened in December 2024 as Hotel Panoff.",
+      "citations": [
+        {"title": "湖北省文物保护单位公告（2021年12月9日）", "org": "湖北省人民政府", "ref": "hubei.gov.cn 巴公房子省保公告", "verified_type": "official"},
+        {"title": "《中国世界文化遗产预备名单》（万里茶道）与武汉市修缮专题", "org": "国家文物局 / 武汉市人民政府", "ref": "wuhan.gov.cn 2019年申遗预备名单及2024年活化报道", "verified_type": "official"}
+      ]
+    },
+    {
+      "id": "bg_frontdesk_services",
+      "entity_id": "hotel_policy",
+      "topic": "frontdesk_services",
+      "keywords_zh": ["人工", "前台", "客服", "电话", "翻译", "叫车", "接机", "发票", "行李", "寄存", "加床", "失物", "报修", "换房", "帮助", "求助"],
+      "keywords_en": ["human", "staff", "front desk", "reception", "concierge", "help", "speak to someone", "luggage", "storage", "extra bed", "invoice", "receipt", "airport pickup", "taxi", "translation", "repair"],
+      "answer_zh": "如需人工协助（如行李寄存、延迟退房、加床/婴儿床、预约接送机或出租车、开具发票、客房设施报修或外宾语言翻译），请直接点击页面上的「一键转前台 / Contact Front Desk」按钮填写房间号（可选）和需求类型，一楼 24 小时前台将第一时间响应并跟进处理。",
+      "answer_en": "Whenever you need personal assistance—such as luggage storage, late check-out, extra beds, airport transfers, invoicing, room maintenance, or English–Chinese translation—simply click the 'Contact Front Desk' button on this page. Our 24-hour reception team will receive your request immediately and follow up with you.",
+      "citations": [
+        {"title": "武汉风貌巴公邸酒店 24 小时前台服务指引", "org": "武汉风貌巴公邸酒店（演示服务协议）", "ref": "24小时礼宾与前台转接通道", "verified_type": "hotel_policy"}
+      ]
+    },
+    {
+      "id": "bg_saig_event",
+      "entity_id": "hotel_policy",
+      "topic": "saig_guests",
+      "keywords_zh": ["saig", "选手", "外宾", "比赛", "会场", "黎黄陂路", "市集", "wifi", "插座", "电压", "转换插头", "adapter"],
+      "keywords_en": ["saig", "competitor", "guest", "foreign", "international", "voltage", "plug", "adapter", "power", "currency", "payment", "wechat", "alipay"],
+      "answer_zh": "欢迎参加 SAIG 活动的外宾与选手入住巴公房子！酒店楼下即为黎黄陂路历史文化街区，步行可达江岸风貌区各主要交流点位。中国大陆标准民用电压为 220V / 50Hz，前台可免费借用多国电源转换插头；境内消费普遍支持微信支付/支付宝绑定国际银行卡，如需换汇指引或路线协助，请一键转前台。",
+      "answer_en": "Welcome to Hotel Panoff, SAIG guests and international visitors! Lihuangpi Road is right outside our entrance, placing you steps from Jiang'an's cultural venues. Standard power in mainland China is 220V / 50Hz, and universal travel adapters are available to borrow at the front desk. Both Alipay and WeChat Pay support international credit cards for convenient local payments; tap 'Contact Front Desk' anytime if you need directions or translation help.",
+      "citations": [
+        {"title": "巴公房子住客与外宾接待实用贴士", "org": "SAIG 住客服务须知（演示资料）", "ref": "国际住客用电、支付与街区出行指引", "verified_type": "hotel_policy"}
+      ]
+    }
+  ]
+}

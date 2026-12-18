@@ -1,0 +1,370 @@
+{
+  "corpus_id": "old_street",
+  "title_zh": "江岸老街故事讲解语料库",
+  "title_en": "Jiang'an Historic District Heritage Corpus",
+  "version": "1.0.0",
+  "buildings": [
+    {
+      "id": "bagong_house",
+      "name_zh": "巴公房子",
+      "name_en": "Bagong House (Panoff Building)",
+      "aliases": ["巴公房子", "大巴公", "小巴公", "巴公邸", "巴诺夫公寓", "红砖三角楼", "bagong", "bagong house", "panoff", "panoff building"],
+      "address_zh": "武汉市江岸区鄱阳街、洞庭街、兰陵路与黎黄陂路交会处",
+      "address_en": "Intersection of Poyang St, Dongting St, Lanling Rd, and Lihuangpi Rd, Jiang'an District, Wuhan",
+      "year": "1901–1910",
+      "protection_zh": "湖北省文物保护单位 / 武汉市一级优秀历史建筑 / 中国世界文化遗产预备名单（万里茶道）",
+      "protection_en": "Hubei Provincial Cultural Heritage Site / Wuhan Class-I Historic Building / China World Heritage Tentative List (Wanli Tea Road)",
+      "sample_questions_zh": [
+        "巴公房子是什么时候建成的？谁出资建造的？",
+        "巴公房子的建筑外观和平面布局有什么特点？",
+        "巴公房子目前是什么级别的文物保护单位？"
+      ],
+      "sample_questions_en": [
+        "When was Bagong House built and who commissioned it?",
+        "What makes Bagong House architecturally distinctive?"
+      ]
+    },
+    {
+      "id": "song_qingling",
+      "name_zh": "宋庆龄汉口旧居（原华俄道胜银行大楼）",
+      "name_en": "Former Residence of Soong Ching Ling in Hankou (Russo-Chinese Bank)",
+      "aliases": ["宋庆龄", "宋庆龄旧居", "宋庆龄汉口旧居", "华俄道胜银行", "黎黄陂路1号", "soong ching ling", "russo-chinese bank", "russo asiatic bank"],
+      "address_zh": "武汉市江岸区沿江大道与黎黄陂路交汇处（黎黄陂路1号）",
+      "address_en": "No. 1 Lihuangpi Road (at the intersection with Yanjiang Avenue), Jiang'an District, Wuhan",
+      "year": "1896",
+      "protection_zh": "全国重点文物保护单位（汉口近代建筑群组成部分）/ 武汉市优秀历史建筑",
+      "protection_en": "Major Historical and Cultural Site Protected at the National Level (Hankou Modern Architectural Complex)",
+      "sample_questions_zh": [
+        "宋庆龄汉口旧居原来是什么建筑？她在那里住了多久？",
+        "宋庆龄汉口旧居的地址在哪里？"
+      ],
+      "sample_questions_en": [
+        "What was Soong Ching Ling's Former Residence in Hankou originally built as?"
+      ]
+    },
+    {
+      "id": "august_7",
+      "name_zh": "八七会议会址",
+      "name_en": "Site of the August 7th Emergency Conference",
+      "aliases": ["八七会议", "八七会议会址", "鄱阳街139号", "怡和新房", "august 7", "august 7th", "august seventh"],
+      "address_zh": "武汉市江岸区鄱阳街139号（原汉口英租界怡和新房）",
+      "address_en": "No. 139 Poyang Street (former Jardine Matheson residences), Jiang'an District, Wuhan",
+      "year": "1927（历史会议）",
+      "protection_zh": "全国重点文物保护单位（第二批，1982年公布）",
+      "protection_en": "Major Historical and Cultural Site Protected at the National Level (2nd Batch, 1982)",
+      "sample_questions_zh": [
+        "八七会议会址在哪里？1927年这里发生了什么重要历史事件？",
+        "八七会议会址是什么时候列为全国重点文物保护单位的？"
+      ],
+      "sample_questions_en": [
+        "What historical event took place at the August 7th Conference Site?"
+      ]
+    },
+    {
+      "id": "zhan_tianyou",
+      "name_zh": "詹天佑故居",
+      "name_en": "Former Residence of Zhan Tianyou",
+      "aliases": ["詹天佑", "詹天佑故居", "洞庭街65号", "zhan tianyou", "jeme tien yow"],
+      "address_zh": "武汉市江岸区洞庭街65号",
+      "address_en": "No. 65 Dongting Street, Jiang'an District, Wuhan",
+      "year": "1912（建屋居住时期）",
+      "protection_zh": "全国重点文物保护单位（第五批，2001年公布）",
+      "protection_en": "Major Historical and Cultural Site Protected at the National Level (5th Batch, 2001)",
+      "sample_questions_zh": [
+        "詹天佑故居在江岸区什么位置？是什么级别文保单位？",
+        "詹天佑在汉口期间主要从事什么工作？"
+      ],
+      "sample_questions_en": [
+        "Where is Zhan Tianyou's Former Residence and what is its heritage status?"
+      ]
+    },
+    {
+      "id": "pinghe_packing",
+      "name_zh": "平和打包厂旧址",
+      "name_en": "Former Pinghe Packing Plant (Liddell Brothers)",
+      "aliases": ["平和打包厂", "平和洋行", "青岛路10号", "工业遗产", "pinghe", "packing plant", "liddell"],
+      "address_zh": "武汉市江岸区青岛路10号（青岛路、洞庭街、鄱阳街合围处）",
+      "address_en": "No. 10 Qingdao Road, Jiang'an District, Wuhan",
+      "year": "1905",
+      "protection_zh": "武汉市文物保护单位 / 武汉市一级工业遗产",
+      "protection_en": "Wuhan Municipal Cultural Heritage Site / Class-I Municipal Industrial Heritage",
+      "sample_questions_zh": [
+        "平和打包厂旧址是哪一年建造的？有什么建筑价值？",
+        "平和打包厂现在改造成什么空间了？"
+      ],
+      "sample_questions_en": [
+        "When was the Pinghe Packing Plant built and why is it notable?"
+      ]
+    },
+    {
+      "id": "new_fourth_army",
+      "name_zh": "汉口新四军军部旧址",
+      "name_en": "Former Headquarters of the New Fourth Army in Hankou",
+      "aliases": ["新四军", "新四军军部", "汉口新四军军部旧址", "胜利街332", "new fourth army", "headquarters"],
+      "address_zh": "武汉市江岸区胜利街332—352号（原汉口日租界大和街）",
+      "address_en": "Nos. 332–352 Shengli Street, Jiang'an District, Wuhan",
+      "year": "1937（军部成立）",
+      "protection_zh": "全国重点文物保护单位（第七批，2013年公布）",
+      "protection_en": "Major Historical and Cultural Site Protected at the National Level (7th Batch, 2013)",
+      "sample_questions_zh": [
+        "汉口新四军军部旧址有什么重要历史意义？",
+        "汉口新四军军部旧址位于哪里？"
+      ],
+      "sample_questions_en": [
+        "What is the historical significance of the Hankou New Fourth Army Headquarters Site?"
+      ]
+    },
+    {
+      "id": "cpc_central",
+      "name_zh": "武汉中共中央机关旧址",
+      "name_en": "Former Site of the CPC Central Committee Organs in Wuhan",
+      "aliases": ["中共中央机关旧址", "武汉中共中央机关旧址", "汉口中共中央机关", "胜利街165", "胜利街163", "四民街", "cpc central"],
+      "address_zh": "武汉市江岸区胜利街163—171号（原汉口俄租界四民街）",
+      "address_en": "Nos. 163–171 Shengli Street (former Simin Street), Jiang'an District, Wuhan",
+      "year": "20世纪初（1927年办公）",
+      "protection_zh": "全国重点文物保护单位（第七批）",
+      "protection_en": "Major Historical and Cultural Site Protected at the National Level (7th Batch)",
+      "sample_questions_zh": [
+        "武汉中共中央机关旧址在哪里？何时在此办公？"
+      ],
+      "sample_questions_en": [
+        "Where is the Former Site of the CPC Central Committee Organs in Wuhan?"
+      ]
+    },
+    {
+      "id": "hsbc_hankou",
+      "name_zh": "汉口汇丰银行大楼",
+      "name_en": "Former HSBC Building in Hankou",
+      "aliases": ["汇丰银行", "汉口汇丰银行", "沿江大道143", "hsbc", "hsbc building"],
+      "address_zh": "武汉市江岸区沿江大道143—144号（与青岛路交汇处）",
+      "address_en": "Nos. 143–144 Yanjiang Avenue (at Qingdao Road), Jiang'an District, Wuhan",
+      "year": "1913–1920",
+      "protection_zh": "全国重点文物保护单位（第六批，汉口近代建筑群子项）",
+      "protection_en": "Major Historical and Cultural Site Protected at the National Level (6th Batch, Hankou Modern Architectural Complex)",
+      "sample_questions_zh": [
+        "汉口汇丰银行大楼是什么时候建成的？地址在哪里？"
+      ],
+      "sample_questions_en": [
+        "When was the Former HSBC Building in Hankou completed?"
+      ]
+    },
+    {
+      "id": "orthodox_church",
+      "name_zh": "汉口东正教堂（原阿列克桑德涅夫堂）",
+      "name_en": "Hankou Orthodox Church (Former St. Alexander Nevsky Church)",
+      "aliases": ["东正教堂", "汉口东正教堂", "阿列克桑德涅夫堂", "鄱阳街38号", "orthodox church", "alexander nevsky"],
+      "address_zh": "武汉市江岸区鄱阳街38号（鄱阳街与天津路交界处）",
+      "address_en": "No. 38 Poyang Street (at Tianjin Road), Jiang'an District, Wuhan",
+      "year": "1885（1892–1895改扩建）",
+      "protection_zh": "湖北省文物保护单位 / 武汉市优秀历史建筑",
+      "protection_en": "Hubei Provincial Cultural Heritage Site / Wuhan Excellent Historic Building",
+      "sample_questions_zh": [
+        "汉口东正教堂始建于哪一年？地址在哪里？"
+      ],
+      "sample_questions_en": [
+        "When was the Hankou Orthodox Church first built?"
+      ]
+    },
+    {
+      "id": "us_navy_ymca",
+      "name_zh": "汉口美国海军青年会旧址",
+      "name_en": "Former U.S. Navy YMCA Building in Hankou",
+      "aliases": ["美国海军青年会", "海军青年会", "黎黄陂路10号", "navy ymca", "ymca"],
+      "address_zh": "武汉市江岸区黎黄陂路10号（原汉口俄租界夷玛街）",
+      "address_en": "No. 10 Lihuangpi Road, Jiang'an District, Wuhan",
+      "year": "1913–1914",
+      "protection_zh": "湖北省文物保护单位 / 武汉市第一批一级优秀历史建筑",
+      "protection_en": "Hubei Provincial Cultural Heritage Site / Wuhan 1st-Batch Class-I Historic Building",
+      "sample_questions_zh": [
+        "汉口美国海军青年会旧址建于哪一年？保护级别是什么？"
+      ],
+      "sample_questions_en": [
+        "When was the Former U.S. Navy YMCA Building on Lihuangpi Road constructed?"
+      ]
+    }
+  ],
+  "fact_cards": [
+    {
+      "id": "os_bagong_history",
+      "entity_id": "bagong_house",
+      "topic": "history_year_builder",
+      "keywords_zh": ["巴公房子", "建成", "始建", "1901", "1910", "巴诺夫", "俄国茶商", "谁建的", "出资", "历史", "第一座多层公寓", "万里茶道", "东方茶港"],
+      "keywords_en": ["bagong house", "panoff", "built", "1901", "1910", "who built", "russian", "tea merchant", "history", "apartment", "wanli tea road"],
+      "answer_zh": "巴公房子始建于1901年，正式建成于1910年（清宣统二年），由俄国茶商、阜昌茶砖厂老板 J.K.巴诺夫（J.K. Panoff，汉口俗称“巴公”）出资兴建。它是汉口第一座多层高端公寓建筑，见证了近代汉口“东方茶港”与中俄“万里茶道”的贸易历史；新中国成立后长期作为民居使用，近年经整体腾退与保护性修缮，于2024年12月以“武汉风貌巴公邸酒店”对外开放。",
+      "answer_en": "Bagong House began construction in 1901 and was completed in 1910. Commissioned by Russian tea merchant J.K. Panoff (nicknamed 'Bagong' locally, owner of the Fuchang Brick Tea Factory), it was Hankou's first multi-story upscale apartment building and a landmark witness to the China–Russia 'Wanli Tea Road' tea trade. After decades of residential use, it underwent careful heritage restoration and reopened in December 2024 as Hotel Panoff.",
+      "citations": [
+        {"title": "《武汉市优秀历史建筑保护图录》与武汉市人民政府公开资料", "org": "武汉市人民政府 / 武汉市自然资源和规划局", "ref": "wuhan.gov.cn 巴公房子历史沿革公开档案", "verified_type": "official"},
+        {"title": "湖北省文物保护单位名录及“万里茶道”申遗专题资料", "org": "湖北省人民政府 / 湖北省文旅厅", "ref": "hubei.gov.cn 2021年湖北省文物保护单位公告", "verified_type": "official"}
+      ]
+    },
+    {
+      "id": "os_bagong_arch",
+      "entity_id": "bagong_house",
+      "topic": "architecture_designer",
+      "keywords_zh": ["巴公房子", "建筑", "风格", "外观", "三角形", "大巴公", "小巴公", "红砖", "56万", "天井", "设计师", "景明洋行", "结构", "修缮"],
+      "keywords_en": ["bagong", "architecture", "triangle", "triangular", "red brick", "bricks", "courtyard", "design", "architect", "great bagong", "little bagong", "restoration"],
+      "answer_zh": "巴公房子坐落于鄱阳街、洞庭街、兰陵路与黎黄陂路交会处，占地近5000平方米，为砖木/砖混结构。其平面呈独特的锐角三角形，三面围合出大型三角形内院，沿街分为面积较大的“大巴公”（近兰陵路）和“小巴公”（近黎黄陂路），锐角端头设尖顶穹顶塔楼。外立面为标志性清水红砖墙（修缮时逐一甄别修复约56万块老红砖），融合廊檐、拱券与西方古典复兴式立柱。关于最初设计者，公开史料记载主要有俄罗斯工程师设计及景明洋行参与设计两种说法；近代保护性修缮由中信建筑设计研究总院按“修旧如旧、最小干预”原则主持。",
+      "answer_en": "Occupying nearly 5,000 square meters at the junction of Poyang, Dongting, Lanling, and Lihuangpi roads, Bagong House features an iconic acute-triangular footprint enclosing a spacious inner courtyard. It is divided into the larger 'Great Bagong' (toward Lanling Road) and 'Little Bagong' (toward Lihuangpi Road), topped with a pointed turret at the corner. Its fair-faced red brick facade—roughly 560,000 historic bricks were individually inspected and restored—blends European neoclassical columns, arches, and balconies. Historical records cite either a Russian engineer or the Hankou firm Hemmings & Berkley (Jingming Yanghang) for the original design, while modern restoration followed minimal-intervention principles led by CITIC General Institute of Architectural Design.",
+      "citations": [
+        {"title": "巴公房子保护修缮工程公开技术报道", "org": "武汉市人民政府 / 中信建筑设计研究总院", "ref": "wuhan.gov.cn & design.citic 修缮专题", "verified_type": "official"}
+      ]
+    },
+    {
+      "id": "os_bagong_protection",
+      "entity_id": "bagong_house",
+      "topic": "protection_level",
+      "keywords_zh": ["巴公房子", "保护", "级别", "文保", "省保", "世界文化遗产", "预备名单", "2021", "2019", "地址", "在哪"],
+      "keywords_en": ["bagong", "protection", "heritage status", "unesco", "tentative list", "hubei", "address", "location", "where"],
+      "answer_zh": "巴公房子位于武汉市江岸区鄱阳街、洞庭街、兰陵路与黎黄陂路交会处（酒店地址为洞庭街73号）。保护认定方面：它被列为武汉市一级优秀历史建筑；2019年作为“中俄万里茶道”重要遗产点被国家文物局列入《中国世界文化遗产预备名单》；2021年12月9日经湖北省人民政府批准列为湖北省文物保护单位。",
+      "answer_en": "Bagong House stands at the intersection of Poyang Street, Dongting Street, Lanling Road, and Lihuangpi Road in Jiang'an District, Wuhan (hotel address: No. 73 Dongting Street). It is designated a Wuhan Class-I Excellent Historic Building, was placed on China's World Heritage Tentative List in 2019 as part of the 'Wanli Tea Road' serial nomination by the National Cultural Heritage Administration, and was approved as a Hubei Provincial Cultural Heritage Site on December 9, 2021.",
+      "citations": [
+        {"title": "湖北省人民政府关于公布第八批湖北省文物保护单位的通知", "org": "湖北省人民政府", "ref": "2021年12月9日公告", "verified_type": "official"},
+        {"title": "《中国世界文化遗产预备名单》（万里茶道）", "org": "国家文物局", "ref": "2019年更新名录", "verified_type": "official"}
+      ]
+    },
+    {
+      "id": "os_song_history",
+      "entity_id": "song_qingling",
+      "topic": "history_address_protection",
+      "keywords_zh": ["宋庆龄", "旧居", "汉口旧居", "华俄道胜银行", "1896", "1927", "财政部", "7个月", "黎黄陂路1号", "沿江大道", "地址", "级别", "历史"],
+      "keywords_en": ["soong ching ling", "former residence", "russo-chinese bank", "1896", "1927", "lihuangpi", "address", "history", "heritage"],
+      "answer_zh": "宋庆龄汉口旧居位于武汉市江岸区沿江大道与黎黄陂路交汇处（黎黄陂路1号）。该建筑原为1896年设立的华俄道胜银行汉口分行大楼；1927年武汉国民政府时期，大楼曾作为国民政府财政部所在地，宋庆龄在此居住并工作约7个月，积极参与革命与妇女解放等活动。该建筑作为“汉口近代建筑群”组成部分属全国重点文物保护单位，同时为武汉市优秀历史建筑，现已辟为宋庆龄汉口旧居纪念馆。",
+      "answer_en": "The Former Residence of Soong Ching Ling in Hankou is located at No. 1 Lihuangpi Road (at Yanjiang Avenue), Jiang'an District. Originally constructed for the Hankou branch of the Russo-Chinese Bank (founded 1896), the building housed the Ministry of Finance during the 1927 Wuhan National Government, when Soong Ching Ling lived and worked there for about seven months. Protected as part of the National-Level 'Hankou Modern Architectural Complex,' it now operates as the Soong Ching Ling Former Residence Memorial Hall.",
+      "citations": [
+        {"title": "宋庆龄汉口旧居纪念馆及汉口近代建筑群公开介绍", "org": "武汉市文化和旅游局 / 央广网公开报道", "ref": "武汉市文物保护单位名录（汉口近代建筑群）", "verified_type": "official"}
+      ]
+    },
+    {
+      "id": "os_aug7_history",
+      "entity_id": "august_7",
+      "topic": "history_address_protection",
+      "keywords_zh": ["八七会议", "会址", "鄱阳街139号", "怡和新房", "1927", "8月7日", "枪杆子里出政权", "全国重点文物保护单位", "1982", "第二批", "地址", "历史", "意义"],
+      "keywords_en": ["august 7", "august 7th", "conference", "poyang", "139", "1927", "1982", "history", "significance", "address", "national heritage"],
+      "answer_zh": "八七会议会址位于武汉市江岸区鄱阳街139号（原汉口英租界怡和新房）。1927年8月7日，中共中央在此召开紧急会议（史称“八七会议”），会议纠正了陈独秀的右倾错误，确定了土地革命和武装反抗国民党反动派的总方针，毛泽东在会上提出“枪杆子里出政权”的著名论断。该会址于1982年被国务院公布为第二批全国重点文物保护单位。",
+      "answer_en": "Located at No. 139 Poyang Street in Jiang'an District (originally the Jardine Matheson residences in the former British Concession), the Site of the August 7th Conference hosted the CPC Central Committee's emergency meeting on August 7, 1927. The conference set the general policy of agrarian revolution and armed resistance, and Mao Zedong famously stated that 'political power grows out of the barrel of a gun.' It was designated a National-Level Protected Historical Site in the 2nd batch in 1982.",
+      "citations": [
+        {"title": "国务院关于公布第二批全国重点文物保护单位的通知", "org": "中华人民共和国国务院 / 武汉市人民政府", "ref": "1982年第二批全国重点文物保护单位名录", "verified_type": "official"}
+      ]
+    },
+    {
+      "id": "os_zhan_history",
+      "entity_id": "zhan_tianyou",
+      "topic": "history_address_protection",
+      "keywords_zh": ["詹天佑", "故居", "洞庭街65号", "铁路", "京张铁路", "粤汉铁路", "川汉铁路", "2001", "第五批", "全国重点文物保护单位", "地址", "工作", "历史"],
+      "keywords_en": ["zhan tianyou", "jeme tien yow", "dongting", "65", "railway", "railroad", "2001", "address", "history", "heritage"],
+      "answer_zh": "詹天佑故居位于武汉市江岸区洞庭街65号，是一座保存完好的近代西式砖木结构住宅，现已辟为詹天佑故居博物馆。中国近代铁路工程专家詹天佑在主持修建京张铁路之后，于1912年南下汉口担任汉粤川铁路会办及督办期间居住于此。该故居于2001年被国务院公布为第五批全国重点文物保护单位。",
+      "answer_en": "Located at No. 65 Dongting Street in Jiang'an District, Zhan Tianyou's Former Residence is a well-preserved early-20th-century Western-style brick-and-timber house now serving as a memorial museum. Zhan Tianyou—pioneer of China's modern railway engineering known for the Beijing–Zhangjiakou Railway—resided here while overseeing the Yuehan and Chuanhan railway projects in Hankou. It was listed as a National-Level Protected Historical Site in the 5th batch in 2001.",
+      "citations": [
+        {"title": "国务院关于公布第五批全国重点文物保护单位的通知", "org": "中华人民共和国国务院 / 武汉市人民政府", "ref": "2001年第五批全国重点文物保护单位名录", "verified_type": "official"}
+      ]
+    },
+    {
+      "id": "os_pinghe_history",
+      "entity_id": "pinghe_packing",
+      "topic": "history_arch_activation",
+      "keywords_zh": ["平和打包厂", "平和洋行", "1905", "青岛路10号", "工业遗产", "钢筋混凝土", "钢梁", "喷淋", "文创", "改造", "地址", "级别", "建筑价值"],
+      "keywords_en": ["pinghe", "packing plant", "1905", "qingdao road", "industrial heritage", "concrete", "steel", "creative", "renovation", "address", "architecture"],
+      "answer_zh": "平和打包厂旧址位于武汉市江岸区青岛路10号（青岛路、洞庭街、鄱阳街合围处），建于1905年（清光绪三十一年），由英商平和洋行创办，是汉口最早、现存最完整的近代大型机械打包厂与工业建筑群。其大跨度钢梁、早期钢筋混凝土楼板和消防喷淋系统在近代工业建筑史上具有重要价值，现为武汉市文物保护单位及市级一级工业遗产。近年经文物保护性修缮，已活化为集文创办公、展览与商业于一体的复合文化空间。",
+      "answer_en": "Situated at No. 10 Qingdao Road in Jiang'an District, the Former Pinghe Packing Plant was established in 1905 by the British firm Liddell Brothers & Co. It is Hankou's earliest and best-preserved large-scale modern mechanical packing complex, prized in industrial architectural history for its long-span steel trusses, early reinforced-concrete slabs, and fire-sprinkler system. Designated a Wuhan Municipal Cultural Heritage Site and Class-I Industrial Heritage, it has been sensitively restored into a vibrant creative and cultural hub.",
+      "citations": [
+        {"title": "武汉市文物保护单位名录与武汉市工业遗产保护清单", "org": "武汉市文化和旅游局 / 中国文明网公开资料", "ref": "武汉市一级工业遗产档案（青岛路10号）", "verified_type": "official"}
+      ]
+    },
+    {
+      "id": "os_n4a_history",
+      "entity_id": "new_fourth_army",
+      "topic": "history_address_protection",
+      "keywords_zh": ["新四军", "军部旧址", "汉口新四军", "胜利街", "332", "352", "1937", "12月25日", "叶挺", "项英", "第七批", "2013", "地址", "历史", "意义"],
+      "keywords_en": ["new fourth army", "headquarters", "shengli street", "1937", "december 25", "ye ting", "xiang ying", "2013", "history", "address"],
+      "answer_zh": "汉口新四军军部旧址位于武汉市江岸区胜利街332—352号（原汉口日租界大和街）。1937年12月25日，新四军军长叶挺、副军长项英在此召开会议，宣告新四军军部正式成立，这里是新四军成立后的第一个军部所在地。2013年被国务院公布为第七批全国重点文物保护单位，现建有汉口新四军军部旧址纪念馆。",
+      "answer_en": "The Former Headquarters of the New Fourth Army in Hankou is located at Nos. 332–352 Shengli Street in Jiang'an District. On December 25, 1937, Commander Ye Ting and Deputy Commander Xiang Ying convened a meeting here to officially establish the New Fourth Army Headquarters—making this its very first headquarters site. It was listed in the 7th batch of National-Level Protected Historical Sites in 2013.",
+      "citations": [
+        {"title": "国务院关于核定并公布第七批全国重点文物保护单位的通知", "org": "中华人民共和国国务院 / 武汉历史文化风貌保护网", "ref": "2013年第七批全国重点文物保护单位名录", "verified_type": "official"}
+      ]
+    },
+    {
+      "id": "os_cpc_history",
+      "entity_id": "cpc_central",
+      "topic": "history_address_protection",
+      "keywords_zh": ["中共中央机关旧址", "武汉中共中央机关", "汉口中共中央", "胜利街", "163", "165", "171", "四民街", "1927", "办公", "全国重点文物保护单位", "地址"],
+      "keywords_en": ["cpc central", "central committee", "shengli street", "163", "165", "1927", "simin", "address", "history", "heritage"],
+      "answer_zh": "武汉中共中央机关旧址位于武汉市江岸区胜利街163—171号（大革命时期为原汉口俄租界四民街）。建筑始建于清末民初（20世纪初期），1927年中共中央机关曾在此办公。该旧址已被列为全国重点文物保护单位（第七批），现建有武汉中共中央机关旧址纪念馆面向公众开放。",
+      "answer_en": "Located at Nos. 163–171 Shengli Street in Jiang'an District (historically Simin Street in the former Russian Concession), this early-20th-century building served as the office of the CPC Central Committee organs in 1927. Designated a National-Level Protected Historical Site (7th batch), it now operates as the Memorial Hall of the Former CPC Central Committee Organs in Wuhan.",
+      "citations": [
+        {"title": "武汉中共中央机关旧址纪念馆官方档案", "org": "武汉市人民政府 / 武汉历史文化风貌保护网", "ref": "wuhan.gov.cn & heritagewuhan.cn", "verified_type": "official"}
+      ]
+    },
+    {
+      "id": "os_hsbc_history",
+      "entity_id": "hsbc_hankou",
+      "topic": "history_address_protection",
+      "keywords_zh": ["汇丰银行", "汉口汇丰", "沿江大道143", "144", "青岛路", "1913", "1920", "第六批", "汉口近代建筑群", "地址", "建成", "保护"],
+      "keywords_en": ["hsbc", "bank", "yanjiang", "143", "1913", "1920", "completed", "built", "address", "heritage"],
+      "answer_zh": "汉口汇丰银行大楼位于武汉市江岸区沿江大道143—144号（与青岛路交汇处）。现存大楼于1913年拆除旧楼重建，至1920年竣工，是沿江大道近代西洋金融建筑群的代表作之一。该大楼作为“汉口近代建筑群”子项被国务院公布为第六批全国重点文物保护单位。",
+      "answer_en": "Located at Nos. 143–144 Yanjiang Avenue (at the corner of Qingdao Road) in Jiang'an District, the Former HSBC Building in Hankou was rebuilt beginning in 1913 and completed in 1920. As a flagship work along Hankou's waterfront banking row, it is protected under the 6th batch of National-Level Cultural Heritage Sites as part of the 'Hankou Modern Architectural Complex.'",
+      "citations": [
+        {"title": "第六批全国重点文物保护单位“汉口近代建筑群”名录", "org": "国家文物局 / 武汉地方志办公室", "ref": "《汉口租界志》及第六批国保名录", "verified_type": "official"}
+      ]
+    },
+    {
+      "id": "os_orthodox_history",
+      "entity_id": "orthodox_church",
+      "topic": "history_address_protection",
+      "keywords_zh": ["东正教堂", "汉口东正教堂", "阿列克桑德涅夫堂", "鄱阳街38号", "天津路", "1885", "1892", "1895", "始建", "改建", "省保", "地址"],
+      "keywords_en": ["orthodox", "church", "alexander nevsky", "poyang", "38", "1885", "1892", "1895", "built", "address", "heritage"],
+      "answer_zh": "汉口东正教堂（原阿列克桑德涅夫堂）位于武汉市江岸区鄱阳街38号（鄱阳街与天津路交界处）。该教堂始建于1885年（最初为砖木结构落成），后于1892—1895年间进行了改建与扩建，是近代中俄茶商社区在汉口留下的重要宗教建筑遗存，现为湖北省文物保护单位及武汉市优秀历史建筑。",
+      "answer_en": "The Hankou Orthodox Church (formerly St. Alexander Nevsky Church) stands at No. 38 Poyang Street (at Tianjin Road) in Jiang'an District. Originally built in 1885 as a brick-and-timber structure and reconstructed/expanded between 1892 and 1895, it is an important architectural relic of Hankou's historic Russian tea-merchant community, protected as a Hubei Provincial Cultural Heritage Site and Wuhan Excellent Historic Building.",
+      "citations": [
+        {"title": "湖北省文物保护单位与武汉市优秀历史建筑档案", "org": "湖北省文物局 / 武汉市文化和旅游局", "ref": "鄱阳街38号东正教堂文保档案", "verified_type": "official"}
+      ]
+    },
+    {
+      "id": "os_ymca_history",
+      "entity_id": "us_navy_ymca",
+      "topic": "history_address_protection",
+      "keywords_zh": ["美国海军青年会", "海军青年会", "黎黄陂路10号", "夷玛街", "1913", "1914", "省保", "一级优秀历史建筑", "地址", "建造", "保护级别"],
+      "keywords_en": ["navy ymca", "ymca", "lihuangpi", "10", "1913", "1914", "built", "constructed", "address", "heritage", "protection"],
+      "answer_zh": "汉口美国海军青年会旧址位于武汉市江岸区黎黄陂路10号（原汉口俄租界夷玛街），于1913年开工建造、1913—1914年间落成。该建筑现为湖北省文物保护单位，同时也是武汉市第一批优秀历史建筑（一级保护）。",
+      "answer_en": "Located at No. 10 Lihuangpi Road in Jiang'an District (historically Yima Street in the former Russian Concession), the Former U.S. Navy YMCA Building began construction in 1913 and was completed around 1913–1914. It is protected as both a Hubei Provincial Cultural Heritage Site and a Wuhan First-Batch Class-I Excellent Historic Building.",
+      "citations": [
+        {"title": "武汉市第一批优秀历史建筑名录与湖北省文物保护单位名录", "org": "武汉市人民政府 / 湖北省人民政府", "ref": "黎黄陂路10号一级优秀历史建筑档案", "verified_type": "official"}
+      ]
+    },
+    {
+      "id": "os_lihuangpi_overview",
+      "entity_id": "lihuangpi_road",
+      "topic": "street_overview",
+      "keywords_zh": ["黎黄陂路", "街头博物馆", "604米", "1900", "1946", "1997", "2023", "国家级旅游休闲街区", "历史街区", "多长", "简介", "老街"],
+      "keywords_en": ["lihuangpi", "street museum", "604", "1900", "1946", "1997", "2023", "historic street", "overview", "how long"],
+      "answer_zh": "黎黄陂路位于武汉市江岸区，全长604米，东南起于沿江大道，西北止于中山大道。道路辟筑于1900年（原属汉口俄租界），1946年正式命名为黎黄陂路。街区两侧保存了数十处近代欧式建筑；1997年江岸区人民政府将其开辟为“黎黄陂路街头博物馆”，2023年获评第二批国家级旅游休闲街区。",
+      "answer_en": "Lihuangpi Road in Jiang'an District stretches 604 meters from Yanjiang Avenue in the southeast to Zhongshan Avenue in the northwest. Built in 1900 within the former Russian Concession and officially named Lihuangpi Road in 1946, it preserves dozens of early modern European-style buildings. Designated the 'Lihuangpi Road Street Museum' by the Jiang'an District Government in 1997, it was named a National Tourist and Leisure Block (2nd batch) in 2023.",
+      "citations": [
+        {"title": "第二批国家级旅游休闲街区名单及《汉口租界志》", "org": "文化和旅游部 / 武汉地方志办公室", "ref": "2023年国家级旅游休闲街区公告", "verified_type": "official"}
+      ]
+    },
+    {
+      "id": "os_xiananfang_overview",
+      "entity_id": "xiananfang",
+      "topic": "street_overview",
+      "keywords_zh": ["咸安坊", "里份", "鄱阳街", "南京路", "青岛路", "老汉口", "住宅", "优秀历史建筑"],
+      "keywords_en": ["xiananfang", "xian'anfang", "lifen", "alleyway", "residential", "poyang", "historic"],
+      "answer_zh": "咸安坊位于武汉市江岸区鄱阳街与南京路、青岛路之间，建于20世纪10年代至30年代，是汉口早期高级里份住宅群的典型代表。建筑融合中西里份院落格局，现为武汉市优秀历史建筑，经保护性更新后成为体验老汉口里份文化的活化街区。",
+      "answer_en": "Nestled between Poyang Street, Nanjing Road, and Qingdao Road in Jiang'an District, Xian'anfang was constructed between the 1910s and 1930s as a premier example of Hankou's upscale 'Lifen' (alleyway courtyard) residential compounds. Listed as a Wuhan Excellent Historic Building, it has been revitalized into a cultural lifestyle quarter showcasing Hankou's historic alleyway architecture.",
+      "citations": [
+        {"title": "武汉市优秀历史建筑与里份保护名录", "org": "武汉历史文化风貌保护网 / 武汉市自然资源和规划局", "ref": "heritagewuhan.cn 咸安坊档案", "verified_type": "official"}
+      ]
+    },
+    {
+      "id": "os_buildings_list",
+      "entity_id": "lihuangpi_road",
+      "topic": "catalog_summary",
+      "keywords_zh": ["哪些老建筑", "10栋", "十栋", "清单", "目录", "推荐路线", "江岸老街", "可以讲解哪些", "有哪些建筑"],
+      "keywords_en": ["which buildings", "list", "10 buildings", "ten buildings", "walking route", "catalog", "cover"],
+      "answer_zh": "本讲解助手覆盖江岸历史风貌区 10 栋核验老建筑及周边街区：1）巴公房子、2）宋庆龄汉口旧居（原华俄道胜银行大楼）、3）八七会议会址、4）詹天佑故居、5）平和打包厂旧址、6）汉口新四军军部旧址、7）武汉中共中央机关旧址、8）汉口汇丰银行大楼、9）汉口东正教堂（原阿列克桑德涅夫堂）、10）汉口美国海军青年会旧址，并附带黎黄陂路与咸安坊街区史料。您可点击任意建筑卡片或直接提问，每条史实均标注公开出处。",
+      "answer_en": "This heritage guide covers 10 verified historic buildings in Wuhan's Jiang'an District plus Lihuangpi Road and Xian'anfang: (1) Bagong House, (2) Former Residence of Soong Ching Ling (Russo-Chinese Bank), (3) August 7th Conference Site, (4) Zhan Tianyou Former Residence, (5) Pinghe Packing Plant, (6) Hankou New Fourth Army Headquarters, (7) Former CPC Central Committee Organs in Wuhan, (8) Former HSBC Building, (9) Hankou Orthodox Church, and (10) Former U.S. Navy YMCA Building. Every historical fact is paired with verified public citations.",
+      "citations": [
+        {"title": "武汉市各级文物保护单位与优秀历史建筑公开名录", "org": "国家文物局 / 湖北省人民政府 / 武汉市人民政府", "ref": "汇总自国保、省保、市保及优秀历史建筑公开公告", "verified_type": "official"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "bagong_house": {
+    "file": "/static/assets/photos/bagong_house.jpg",
+    "author": "Saigyouji-Noriko",
+    "license": "CC BY-SA 4.0"
+  },
+  "bagong_side": {
+    "file": "/static/assets/photos/bagong_side.jpg",
+    "author": "Towerman",
+    "license": "CC BY-SA 3.0"
+  },
+  "song_qingling": {
+    "file": "/static/assets/photos/song_qingling.jpg",
+    "author": "Windmemories",
+    "license": "CC BY-SA 4.0"
+  },
+  "august_7": {
+    "file": "/static/assets/photos/august_7.jpg",
+    "author": "Saigyouji-Noriko",
+    "license": "CC BY-SA 4.0"
+  },
+  "zhan_tianyou": {
+    "file": "/static/assets/photos/zhan_tianyou.jpg",
+    "author": "Windmemories",
+    "license": "CC BY-SA 4.0"
+  },
+  "pinghe_packing": {
+    "file": "/static/assets/photos/pinghe_packing.jpg",
+    "author": "Windmemories",
+    "license": "CC BY-SA 4.0"
+  },
+  "new_fourth_army": {
+    "file": "/static/assets/photos/new_fourth_army.jpg",
+    "author": "Time-137",
+    "license": "CC BY-SA 4.0"
+  },
+  "cpc_central": {
+    "file": "/static/assets/photos/cpc_central.jpg",
+    "author": "霧島聖",
+    "license": "CC BY-SA 4.0"
+  },
+  "hsbc_hankou": {
+    "file": "/static/assets/photos/hsbc_hankou.jpg",
+    "author": "Howchou",
+    "license": "CC BY-SA 3.0"
+  },
+  "orthodox_church": {
+    "file": "/static/assets/photos/orthodox_church.jpg",
+    "author": "Chen Huang",
+    "license": "CC BY 3.0"
+  },
+  "us_navy_ymca": {
+    "file": "/static/assets/photos/us_navy_ymca.jpg",
+    "author": "Saigyouji-Noriko",
+    "license": "CC BY-SA 4.0"
+  }
+}
